@@ -1,5 +1,8 @@
 # Roboternetz-Community:<br>Das offene Auffangbecken & Die Zukunft der Robotik 
 
+#### Das neue Forum ist erreichbar unter: https://makercom.de
+
+##
 ## Moppis offizielle Chronik nach eingehender Recherche des Forumdatenbestandes
 Ihr findet die Chronik hier: https://github.com/roboternetz-community/community/blob/main/CHRONIK.md
 
